@@ -19,3 +19,7 @@ curl -fsSL https://github.com/younessssssss/dotagent-releases/releases/latest/do
 ```
 
 - `--headless` · `--desktop` · `--system` (`.deb` / Arch) · `--yes` · `--json`
+
+## Feedback
+
+Bugs or feedback? [Open an issue](https://github.com/younessssssss/dotagent-releases/issues) or email `contact@lemotoriste.com`.
